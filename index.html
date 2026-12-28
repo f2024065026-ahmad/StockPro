@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IMS StockPro | Get Started</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #252525; --dark: #202124; --card: #2d2d32;
+    --green: #22c55e; --green-hover: #16a34a;
+    --pink: #ec4899; --pink-hover: #db2777;
+    --text: #d1d5db; --muted: #9ca3af;
+    --side: max(20px, calc((100% - 1300px) / 2));
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Inter, Arial, sans-serif; background: var(--bg); color: #fff; }
+  a { color: inherit; text-decoration: none; }
+  a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+  /* Header */
+  header { background: var(--dark); min-height: 84px; padding: 18px var(--side);
+    display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand-tile { width: 46px; height: 46px; display: grid; place-items: center; }
+  .brand strong { display: block; font-size: 20px; }
+  .brand span { font-size: 11px; font-weight: 500; color: var(--text); }
+  nav { display: flex; align-items: center; gap: 28px; }
+  .link { padding: 12px 19px; border-radius: 8px; background: var(--dark); font-size: 14px; font-weight: 700; }
+
+  /* Buttons */
+  .btn { display: inline-flex; justify-content: center; align-items: center; width: 146px; height: 42px;
+    border-radius: 10px; font-size: 13px; font-weight: 700; color: var(--dark); white-space: pre; }
+  .btn-pink { background: var(--pink); }
+  .btn-pink:hover { background: var(--pink-hover); }
+  .btn-green { background: var(--green); }
+  .btn-green:hover { background: var(--green-hover); }
+
+  /* Hero */
+  .hero { min-height: 518px; padding: 47px var(--side) 43px; display: grid;
+    grid-template-columns: minmax(0, 548fr) minmax(0, 737fr); gap: 15px; align-items: start; }
+  .intro { padding-top: 35px; display: flex; flex-direction: column; align-items: flex-start; gap: 23px; }
+  .tag { background: #202b27; color: var(--green); font-size: 11px; font-weight: 700;
+    padding: 6px 10px; border-radius: 5px; white-space: pre; }
+  h1 { font-size: clamp(38px, 4.2vw, 60px); line-height: 1.083; letter-spacing: -0.03em; }
+  .intro p.lead { max-width: 474px; font-size: 17px; line-height: 27px; color: var(--text); }
+  .actions { display: flex; gap: 13px; flex-wrap: wrap; }
+
+  .preview { background: var(--dark); border: 1px solid #22c55e61; border-radius: 16px;
+    box-shadow: 0 14px 36px #22c55e1c; padding: 10px 11px 13px; }
+  .preview-bar { display: flex; gap: 8px; font-size: 10px; font-weight: 700; color: var(--text); margin-bottom: 12px; }
+  .preview-bar i { font-style: normal; }
+  .preview svg { display: block; width: 100%; height: auto; }
+
+  /* Features */
+  .features { background: var(--dark); padding: 28px var(--side) 14px; min-height: 240px; }
+  .features small { display: block; color: var(--green); font-size: 11px; font-weight: 700; margin-bottom: 7px; }
+  h2 { font-size: 29px; }
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 25px; }
+  .card { background: var(--card); border: 1px solid #9ca3af2b; border-radius: 11px; padding: 15px; min-height: 110px; }
+  .card b { display: block; font-size: 11px; color: var(--green); }
+  .card:nth-child(even) b { color: var(--pink); }
+  .card h3 { font-size: 15px; margin: 10px 0; }
+  .card p { font-size: 13px; line-height: 19px; color: var(--text); }
+
+  /* Footer */
+  footer { padding: 10px var(--side); display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  footer strong { display: block; font-size: 16px; margin-bottom: 5px; }
+  footer p { font-size: 12px; color: var(--muted); }
+  footer .link { white-space: pre; }
+
+  /* Tablet / Mobile */
+  @media (max-width: 1000px) {
+    .hero { grid-template-columns: 1fr; gap: 35px; }
+    .cards { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    nav { gap: 6px; }
+    .link { padding: 10px; }
+    .cards { grid-template-columns: 1fr; }
+  }
+</style>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 1 29 8.5 16 16 3 8.5Z' fill='%23ec4899'/><path d='M3 8.5 16 16V31L3 23.5Z' fill='%2322c55e'/><path d='M29 8.5 16 16V31L29 23.5Z' fill='%2315803d'/></svg>">
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="brand-tile"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1 29 8.500 16 16 3 8.500Z" fill="#ec4899"/><path d="M3 8.500 16 16V31L3 23.500Z" fill="#22c55e"/><path d="M29 8.500 16 16V31L29 23.500Z" fill="#15803d"/></svg></div>
+    <div><strong>IMS StockPro</strong><span>Smart Inventory. Better Control.</span></div>
+  </div>
+  <nav>
+    <a class="link" href="#features">Features</a>
+    <a class="link" href="login.html">Log in</a>
+    <a class="btn btn-pink" href="login.html">Get Started  →</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="intro">
+      <div class="tag">●   INVENTORY OPERATIONS</div>
+      <h1>Manage Your<br>Inventory Smarter.</h1>
+      <p class="lead">Track inventory and stock movements, receive products with barcode scanning, and turn live stock activity into automated reports.</p>
+      <div class="actions">
+        <a class="btn btn-pink" href="login.html">Get Started  →</a>
+        <a class="btn btn-green" href="#features">Learn More  ↓</a>
+      </div>
+    </div>
+    <div class="preview">
+      <div class="preview-bar">
+        <i style="color:var(--pink)">●</i><i style="color:var(--green)">●</i><i style="color:var(--muted)">●</i>
+        <span style="margin-left:14px">STOCKPRO WORKSPACE</span>
+      </div>
+      <svg viewBox="0 0 713 378" role="img" aria-label="StockPro dashboard preview"><rect x="0" y="0" width="713" height="378" rx="10" fill="#252525" stroke="#9ca3af22"/>
+<rect x="0" y="0" width="123" height="378" rx="0" fill="#202b27" stroke="none"/>
+<text x="10" y="16" font-size="5" fill="#9ca3af" font-weight="700" text-anchor="start">WORKSPACE / PAKISTAN</text>
+<rect x="8" y="25" width="107" height="17" rx="4" fill="#22c55e" stroke="none"/>
+<rect x="15" y="30.5" width="6" height="6" rx="1.5" fill="none" stroke="#202124"/>
+<text x="28" y="36.0" font-size="6.3" fill="#202124" font-weight="700" text-anchor="start">Dashboard</text>
+<rect x="15" y="49.8" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="55.3" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">Products</text>
+<rect x="15" y="69.1" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="74.6" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">Stock Management</text>
+<rect x="15" y="88.4" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="93.9" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">Barcode Scanner</text>
+<rect x="15" y="107.7" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="113.2" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">Purchase Orders</text>
+<rect x="15" y="127.0" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="132.5" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">Sales &amp; Checkout</text>
+<rect x="15" y="146.3" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="151.8" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">Low Stock Alerts</text>
+<rect x="15" y="165.6" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="171.1" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">Expiry Management</text>
+<rect x="15" y="184.9" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="190.4" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">Warehouse Locations</text>
+<rect x="15" y="204.20000000000002" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="209.70000000000002" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">Reports &amp; Audit Logs</text>
+<rect x="15" y="223.5" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="229.0" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">User Management</text>
+<rect x="15" y="242.8" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="248.3" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">Approvals</text>
+<rect x="15" y="262.1" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="267.6" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">AI Insights</text>
+<rect x="15" y="281.4" width="6" height="6" rx="1.5" fill="none" stroke="#d1d5db"/>
+<text x="28" y="286.9" font-size="6.3" fill="#d1d5db" font-weight="700" text-anchor="start">Settings</text>
+<rect x="8" y="329" width="107" height="49" rx="7" fill="#2d2d32" stroke="#ec4899"/>
+<text x="14" y="343" font-size="5" fill="#ec4899" font-weight="700" text-anchor="start">✦ STOCKPRO PLUS</text>
+<text x="14" y="355" font-size="7" fill="#fff" font-weight="700" text-anchor="start">Plan ahead with AI</text>
+<text x="14" y="365" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="start">Forecast demand and reduce waste.</text>
+<rect x="14" y="372" width="95" height="6" rx="2" fill="#ec4899" stroke="none"/>
+<text x="141" y="18" font-size="5" fill="#22c55e" font-weight="700" text-anchor="start">WORKSPACE / OVERVIEW</text>
+<text x="141" y="38" font-size="15" fill="#fff" font-weight="700" text-anchor="start">Welcome Back, Ahmad Khan!</text>
+<text x="141" y="54" font-size="6.5" fill="#d1d5db" font-weight="400" text-anchor="start">See what’s moving across your inventory today.</text>
+<rect x="642" y="30" width="53" height="20" rx="4" fill="#22c55e" stroke="none"/>
+<text x="668" y="42" font-size="6" fill="#202124" font-weight="700" text-anchor="middle">Date range</text>
+<rect x="141.0" y="67" width="133" height="58" rx="6" fill="#2d2d32" stroke="#9ca3af22"/>
+<text x="149.0" y="80" font-size="5" fill="#9ca3af" font-weight="700" text-anchor="start">TOTAL PRODUCTS</text>
+<text x="149.0" y="99" font-size="13" fill="#fff" font-weight="700" text-anchor="start">6</text>
+<text x="149.0" y="117" font-size="5" fill="#22c55e" font-weight="700" text-anchor="start">Active catalog items</text>
+<rect x="249.0" y="73" width="17" height="17" rx="4" fill="#22c55e30" stroke="none"/>
+<rect x="254.0" y="78" width="7" height="7" rx="1" fill="none" stroke="#22c55e"/>
+<path d="M199.0 118 C211.0 116,213.0 105,223.0 110 S236.0 118,241.0 100 S251.0 115,257.0 96 S263.0 112,271.0 108" fill="none" stroke="#22c55e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="281.7" y="67" width="133" height="58" rx="6" fill="#2d2d32" stroke="#9ca3af22"/>
+<text x="289.7" y="80" font-size="5" fill="#9ca3af" font-weight="700" text-anchor="start">LOW STOCK ITEMS</text>
+<text x="289.7" y="99" font-size="13" fill="#fff" font-weight="700" text-anchor="start">1</text>
+<text x="289.7" y="117" font-size="5" fill="#ec4899" font-weight="700" text-anchor="start">Below reorder level</text>
+<rect x="389.7" y="73" width="17" height="17" rx="4" fill="#ec489930" stroke="none"/>
+<rect x="394.7" y="78" width="7" height="7" rx="1" fill="none" stroke="#ec4899"/>
+<path d="M339.7 118 C351.7 116,353.7 105,363.7 110 S376.7 118,381.7 100 S391.7 115,397.7 96 S403.7 112,411.7 108" fill="none" stroke="#ec4899" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="422.4" y="67" width="133" height="58" rx="6" fill="#2d2d32" stroke="#9ca3af22"/>
+<text x="430.4" y="80" font-size="5" fill="#9ca3af" font-weight="700" text-anchor="start">TOTAL STOCK</text>
+<text x="430.4" y="99" font-size="13" fill="#fff" font-weight="700" text-anchor="start">145</text>
+<text x="430.4" y="117" font-size="5" fill="#22c55e" font-weight="700" text-anchor="start">Units available</text>
+<rect x="530.4" y="73" width="17" height="17" rx="4" fill="#22c55e30" stroke="none"/>
+<rect x="535.4" y="78" width="7" height="7" rx="1" fill="none" stroke="#22c55e"/>
+<path d="M480.4 118 C492.4 116,494.4 105,504.4 110 S517.4 118,522.4 100 S532.4 115,538.4 96 S544.4 112,552.4 108" fill="none" stroke="#22c55e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="563.0999999999999" y="67" width="133" height="58" rx="6" fill="#2d2d32" stroke="#9ca3af22"/>
+<text x="571.0999999999999" y="80" font-size="5" fill="#9ca3af" font-weight="700" text-anchor="start">TOTAL SALES</text>
+<text x="571.0999999999999" y="99" font-size="13" fill="#fff" font-weight="700" text-anchor="start">Rs. 842,600</text>
+<text x="571.0999999999999" y="117" font-size="5" fill="#ec4899" font-weight="700" text-anchor="start">Net sales this period</text>
+<rect x="671.0999999999999" y="73" width="17" height="17" rx="4" fill="#ec489930" stroke="none"/>
+<rect x="676.0999999999999" y="78" width="7" height="7" rx="1" fill="none" stroke="#ec4899"/>
+<path d="M621.0999999999999 118 C633.0999999999999 116,635.0999999999999 105,645.0999999999999 110 S658.0999999999999 118,663.0999999999999 100 S673.0999999999999 115,679.0999999999999 96 S685.0999999999999 112,693.0999999999999 108" fill="none" stroke="#ec4899" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="141" y="131" width="325" height="140" rx="6" fill="#2d2d32" stroke="#9ca3af22"/>
+<text x="148" y="146" font-size="7.5" fill="#fff" font-weight="700" text-anchor="start">Inventory overview</text>
+<text x="148" y="157" font-size="5.5" fill="#9ca3af" font-weight="400" text-anchor="start">Units on hand and allocated inventory</text>
+<circle cx="375" cy="146" r="2" fill="#22c55e"/>
+<text x="380" y="148" font-size="5.5" fill="#d1d5db" font-weight="400" text-anchor="start">On hand</text>
+<circle cx="418" cy="146" r="2" fill="#ec4899"/>
+<text x="423" y="148" font-size="5.5" fill="#d1d5db" font-weight="400" text-anchor="start">Allocated</text>
+<text x="149" y="175" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="start">25k</text>
+<path d="M166 173H455" fill="none" stroke="#9ca3af25" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="149" y="196" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="start">20k</text>
+<path d="M166 194H455" fill="none" stroke="#9ca3af25" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="149" y="217" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="start">15k</text>
+<path d="M166 215H455" fill="none" stroke="#9ca3af25" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="149" y="238" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="start">10k</text>
+<path d="M166 236H455" fill="none" stroke="#9ca3af25" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166 222 C185 222,190 205,210 205 S245 219,265 218 S300 199,325 200 S345 210,358 208 S385 184,405 183 S425 192,435 190 S448 180,454 175 V240 H166Z" fill="#22c55e" opacity=".08"/>
+<path d="M166 222 C185 222,190 205,210 205 S245 219,265 218 S300 199,325 200 S345 210,358 208 S385 184,405 183 S425 192,435 190 S448 180,454 175" fill="none" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166 231 C185 231,190 224,208 225 S240 233,265 232 S300 224,325 230 S345 236,358 232 S380 209,400 209 S420 217,432 216 S448 205,454 198 V240 H166Z" fill="#ec4899" opacity=".08"/>
+<path d="M166 231 C185 231,190 224,208 225 S240 233,265 232 S300 224,325 230 S345 236,358 232 S380 209,400 209 S420 217,432 216 S448 205,454 198" fill="none" stroke="#ec4899" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170.0" y="259" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Apr 1</text>
+<text x="216.5" y="259" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Apr 5</text>
+<text x="263.0" y="259" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Apr 10</text>
+<text x="309.5" y="259" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Apr 15</text>
+<text x="356.0" y="259" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Apr 20</text>
+<text x="402.5" y="259" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Apr 25</text>
+<text x="449.0" y="259" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Apr 30</text>
+<rect x="474" y="131" width="221" height="73" rx="6" fill="#2d2d32" stroke="#9ca3af22"/>
+<text x="481" y="146" font-size="7.5" fill="#fff" font-weight="700" text-anchor="start">Quick actions</text>
+<rect x="481" y="154" width="100" height="18" rx="4" fill="#ec4899" stroke="none"/>
+<text x="531" y="165.5" font-size="6" fill="#202124" font-weight="700" text-anchor="middle">+ Add Product</text>
+<rect x="586" y="154" width="100" height="18" rx="4" fill="#ec4899" stroke="none"/>
+<text x="636" y="165.5" font-size="6" fill="#202124" font-weight="700" text-anchor="middle">+ New Order</text>
+<rect x="481" y="176" width="100" height="18" rx="4" fill="#22c55e" stroke="none"/>
+<text x="531" y="187.5" font-size="6" fill="#202124" font-weight="700" text-anchor="middle">▣ Scan Barcode</text>
+<rect x="586" y="176" width="100" height="18" rx="4" fill="#22c55e" stroke="none"/>
+<text x="636" y="187.5" font-size="6" fill="#202124" font-weight="700" text-anchor="middle">↗ View Reports</text>
+<rect x="474" y="212" width="221" height="59" rx="6" fill="#2d2d32" stroke="#9ca3af22"/>
+<text x="481" y="227" font-size="7.5" fill="#fff" font-weight="700" text-anchor="start">Stock in / stock out</text>
+<circle cx="642" cy="226" r="2" fill="#22c55e"/>
+<text x="646" y="228" font-size="5" fill="#d1d5db" font-weight="400" text-anchor="start">In</text>
+<circle cx="668" cy="226" r="2" fill="#ec4899"/>
+<text x="672" y="228" font-size="5" fill="#d1d5db" font-weight="400" text-anchor="start">Out</text>
+<rect x="500.0" y="241" width="6" height="12" rx="1" fill="#22c55e" stroke="none"/>
+<rect x="509.0" y="245" width="6" height="8" rx="1" fill="#ec4899" stroke="none"/>
+<text x="507.0" y="263" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Mon</text>
+<rect x="526.3" y="232" width="6" height="21" rx="1" fill="#22c55e" stroke="none"/>
+<rect x="535.3" y="239" width="6" height="14" rx="1" fill="#ec4899" stroke="none"/>
+<text x="533.3" y="263" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Tue</text>
+<rect x="552.6" y="237" width="6" height="16" rx="1" fill="#22c55e" stroke="none"/>
+<rect x="561.6" y="242" width="6" height="11" rx="1" fill="#ec4899" stroke="none"/>
+<text x="559.6" y="263" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Wed</text>
+<rect x="578.9" y="234" width="6" height="19" rx="1" fill="#22c55e" stroke="none"/>
+<rect x="587.9" y="237" width="6" height="16" rx="1" fill="#ec4899" stroke="none"/>
+<text x="585.9" y="263" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Thu</text>
+<rect x="605.2" y="230" width="6" height="23" rx="1" fill="#22c55e" stroke="none"/>
+<rect x="614.2" y="236" width="6" height="17" rx="1" fill="#ec4899" stroke="none"/>
+<text x="612.2" y="263" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Fri</text>
+<rect x="631.5" y="240" width="6" height="13" rx="1" fill="#22c55e" stroke="none"/>
+<rect x="640.5" y="245" width="6" height="8" rx="1" fill="#ec4899" stroke="none"/>
+<text x="638.5" y="263" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Sat</text>
+<rect x="657.8" y="236" width="6" height="17" rx="1" fill="#22c55e" stroke="none"/>
+<rect x="666.8" y="242" width="6" height="11" rx="1" fill="#ec4899" stroke="none"/>
+<text x="664.8" y="263" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="middle">Sun</text>
+<rect x="141" y="278" width="325" height="96" rx="6" fill="#2d2d32" stroke="#9ca3af22"/>
+<text x="148" y="293" font-size="7.5" fill="#fff" font-weight="700" text-anchor="start">Recent products</text>
+<text x="448" y="293" font-size="6" fill="#22c55e" font-weight="700" text-anchor="end">View all ↗</text>
+<text x="148" y="310" font-size="4.5" fill="#9ca3af" font-weight="700" text-anchor="start">PRODUCT</text>
+<text x="267" y="310" font-size="4.5" fill="#9ca3af" font-weight="700" text-anchor="start">SKU</text>
+<text x="338" y="310" font-size="4.5" fill="#9ca3af" font-weight="700" text-anchor="start">ON HAND</text>
+<text x="398" y="310" font-size="4.5" fill="#9ca3af" font-weight="700" text-anchor="start">STATUS</text>
+<path d="M148 316.0H459" fill="none" stroke="#9ca3af25" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="148" y="327.0" font-size="5.8" fill="#fff" font-weight="700" text-anchor="start">Atlas USB-C Hub</text>
+<text x="267" y="327.0" font-size="5.5" fill="#d1d5db" font-weight="400" text-anchor="start">AT-HUB-08</text>
+<text x="338" y="327.0" font-size="5.5" fill="#d1d5db" font-weight="400" text-anchor="start">124</text>
+<circle cx="400" cy="325.0" r="2" fill="#22c55e"/>
+<text x="406" y="327.0" font-size="5.5" fill="#22c55e" font-weight="700" text-anchor="start">In stock</text>
+<path d="M148 334.5H459" fill="none" stroke="#9ca3af25" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="148" y="345.5" font-size="5.8" fill="#fff" font-weight="700" text-anchor="start">Flux Mechanical Keyboard</text>
+<text x="267" y="345.5" font-size="5.5" fill="#d1d5db" font-weight="400" text-anchor="start">FL-KB-01</text>
+<text x="338" y="345.5" font-size="5.5" fill="#d1d5db" font-weight="400" text-anchor="start">7</text>
+<circle cx="400" cy="343.5" r="2" fill="#ec4899"/>
+<text x="406" y="345.5" font-size="5.5" fill="#ec4899" font-weight="700" text-anchor="start">Low stock</text>
+<path d="M148 353.0H459" fill="none" stroke="#9ca3af25" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="148" y="364.0" font-size="5.8" fill="#fff" font-weight="700" text-anchor="start">Orbit Wireless Mouse</text>
+<text x="267" y="364.0" font-size="5.5" fill="#d1d5db" font-weight="400" text-anchor="start">OR-MS-24</text>
+<text x="338" y="364.0" font-size="5.5" fill="#d1d5db" font-weight="400" text-anchor="start">0</text>
+<circle cx="400" cy="362.0" r="2" fill="#ef4444"/>
+<text x="406" y="364.0" font-size="5.5" fill="#ef4444" font-weight="700" text-anchor="start">Out of stock</text>
+<rect x="474" y="278" width="221" height="96" rx="6" fill="#2d2d32" stroke="#9ca3af22"/>
+<text x="481" y="293" font-size="7.5" fill="#fff" font-weight="700" text-anchor="start">Stock alerts</text>
+<text x="682" y="293" font-size="6" fill="#22c55e" font-weight="700" text-anchor="end">View alerts ↗</text>
+<circle cx="484" cy="311" r="2" fill="#ef4444"/>
+<text x="492" y="311" font-size="5.8" fill="#fff" font-weight="700" text-anchor="start">Orbit Wireless Mouse</text>
+<text x="492" y="319" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="start">Out of stock · West Annex</text>
+<text x="681" y="316" font-size="9" fill="#9ca3af" font-weight="400" text-anchor="start">›</text>
+<path d="M481 324H688" fill="none" stroke="#9ca3af25" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="484" cy="332" r="2" fill="#ec4899"/>
+<text x="492" y="332" font-size="5.8" fill="#fff" font-weight="700" text-anchor="start">Flux Mechanical Keyboard</text>
+<text x="492" y="340" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="start">7 left · minimum 25</text>
+<text x="681" y="337" font-size="9" fill="#9ca3af" font-weight="400" text-anchor="start">›</text>
+<path d="M481 345H688" fill="none" stroke="#9ca3af25" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="484" cy="353" r="2" fill="#f59e0b"/>
+<text x="492" y="353" font-size="5.8" fill="#fff" font-weight="700" text-anchor="start">Cedar Screen Wipes</text>
+<text x="492" y="361" font-size="5" fill="#9ca3af" font-weight="400" text-anchor="start">Expires in 12 days</text>
+<text x="681" y="358" font-size="9" fill="#9ca3af" font-weight="400" text-anchor="start">›</text></svg>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <small>WHAT YOU CAN DO</small>
+    <h2>From receiving to reporting</h2>
+    <div class="cards">
+      <article class="card"><b>01</b><h3>Smart Stock Tracking</h3><p>See on-hand stock and catch low inventory early.</p></article>
+      <article class="card"><b>02</b><h3>Barcode Management</h3><p>Find products by SKU and speed up receiving.</p></article>
+      <article class="card"><b>03</b><h3>Purchase Order Management</h3><p>Create, review, and follow supplier orders.</p></article>
+      <article class="card"><b>04</b><h3>Real-Time Inventory Reports</h3><p>Review stock movements, sales, and audit activity.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div>
+    <strong>IMS StockPro</strong>
+    <p>Smart Inventory. Better Control.</p>
+  </div>
+  <a class="link" href="login.html">Log in  →</a>
+</footer>
+
+</body>
+</html>

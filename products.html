@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IMS StockPro | Products</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><style>
+.add{background:var(--pink);color:var(--dark);font-size:13px;font-weight:700;padding:11px 16px;border-radius:8px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;background:var(--card);border-radius:10px;padding:10px 12px;margin:20px 0 16px}
+.filters>*{background:#333;border:0;border-radius:8px;color:#fff;font:700 12px Inter,Arial;padding:11px 16px}
+.filters input{width:260px;font-weight:400}
+.scroll{overflow-x:auto;min-height:380px} table{width:100%;border-collapse:collapse;font-size:13px;min-width:860px;text-align:left}
+th{background:var(--dark);font-size:10px;color:var(--muted);padding:12px 8px} td{padding:10px 8px;border-bottom:1px solid #9ca3af33;color:#d1d5db} td b{color:#fff}
+td i{display:inline-grid;place-items:center;width:32px;height:32px;background:var(--dark);border-radius:8px;margin-right:8px;font-style:normal}
+td span{background:#333;border-radius:12px;padding:5px 10px;font-size:11px;font-weight:700;white-space:nowrap}
+td summary{list-style:none;cursor:pointer;color:var(--green);font-weight:700} td details div{display:flex;gap:10px;margin-top:6px;font-size:12px} td button{background:none;border:0;color:#ef4444;cursor:pointer;font:600 12px Inter,Arial}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #22c55e;outline-offset:2px}
+</style><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 1 29 8.5 16 16 3 8.5Z' fill='%23ec4899'/><path d='M3 8.5 16 16V31L3 23.5Z' fill='%2322c55e'/><path d='M29 8.5 16 16V31L29 23.5Z' fill='%2315803d'/></svg>">
+</head><body>
+<aside>
+<div class="brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1 29 8.5 16 16 3 8.5Z" fill="#ec4899"/><path d="M3 8.5 16 16V31L3 23.5Z" fill="#22c55e"/><path d="M29 8.5 16 16V31L29 23.5Z" fill="#15803d"/></svg><div>IMS StockPro<small>INVENTORY OPERATIONS</small></div></div>
+<p class="ws">WORKSPACE / PAKISTAN</p>
+<nav aria-label="Main"><a href="dashboard.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v9H3zM14 3h7v5h-7zM14 12h7v9h-7zM3 16h7v5H3z"/></svg>Dashboard</a><a href="products.html" class=on aria-current=page><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg>Products</a><a href="stock.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-4-4M20 16H4l4 4"/></svg>Stock Management</a><a href="barcode.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V3h4M17 3h4v4M21 17v4h-4M7 21H3v-4M8 8v8M12 8v8M16 8v8"/></svg>Barcode Scanner</a><a href="purchase-orders.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H5v17h14V4h-3M8 2h8v4H8zM8 11h8M8 15h8"/></svg>Purchase Orders</a><a href="sales.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h3l3 13h11l3-9H6M9 20h.01M18 20h.01"/></svg>Sales &amp; Checkout</a><a href="low-stock.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2zM12 10v5M12 18h.01"/></svg>Low Stock Alerts</a><a href="expiry.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4"/></svg>Expiry Management</a><a href="warehouse.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12M8 21v-8h8v8"/></svg>Warehouse Locations</a><a href="reports.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v18h17M9 17v-6M14 17V7M19 17v-4"/></svg>Reports &amp; Audit Logs</a><a href="users.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a4 4 0 100-8 4 4 0 000 8M2 21v-2a5 5 0 015-5h4a5 5 0 015 5v2M17 4a4 4 0 010 7M22 21v-2a5 5 0 00-4-5"/></svg>User Management</a><a href="approvals.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v7c0 5-4 8-8 10-4-2-8-5-8-10V5zM8 12l3 3 5-6"/></svg>Approvals</a><a href="ai-insights.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg>AI Insights</a><a href="settings.html"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15a3 3 0 100-6 3 3 0 000 6M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Settings</a></nav>
+<div class="plus"><em>✦ STOCKPRO PLUS</em><b>Plan ahead with AI</b>Forecast demand and reduce waste.<a href="ai-insights.html">Explore Plus ↗</a></div>
+</aside>
+<div>
+<header><input type="search" aria-label="Search" placeholder="Search products, orders, suppliers..."><span class="store">Ahmad Inventory Store</span>
+<details class="user"><summary><span class="av">AK</span><span>Ahmad Khan<small>Admin</small></span>⌄</summary><a href="login.html">Log out</a></details></header>
+<main>
+<div class="head"><div><em>WORKSPACE / PRODUCTS</em><h1>Product Management</h1><p>Track SKU availability, pricing, and suppliers across your catalog.</p></div><a class="add" href="add-product.html">+ Add Product</a></div>
+<div class="filters"><input type="search" id="q" placeholder="Search products" aria-label="Search products"><select id="cat" aria-label="Category"><option value="">All categories</option><option>Laptops</option><option>Peripherals</option><option>Accessories</option></select><select id="st" aria-label="Stock status"><option value="">All stock statuses</option><option>In Stock</option><option>Low Stock</option><option>Out of Stock</option></select><button id="clear">Clear filters</button></div>
+<section class="box"><h2>Product catalog</h2><p class="sub">Manage prices, quantities, and stock status across both warehouses.</p>
+<div class="scroll"><table><thead><tr><th>PRODUCT</th><th>PRODUCT ID</th><th>CATEGORY</th><th>SKU</th><th>QUANTITY</th><th>PRICE</th><th>STATUS</th><th>ACTIONS</th></tr></thead><tbody></tbody></table></div>
+<p id="empty" class="sub" hidden>No products match these filters.</p><p class="sub" id="count"></p></section>
+</main></div><script type="text/later" src="products-data.js"></script>
+<script type="text/later">
+  const $ = id => document.getElementById(id);
+  const esc = v => String(v).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  document.querySelector('tbody').innerHTML = loadProducts().map((p, n) => {
+    const status = p.quantity <= 0 ? 'Out of Stock' : p.quantity <= p.min ? 'Low Stock' : 'In Stock';
+    const color = {'In Stock':'#22c55e','Low Stock':'#ec4899','Out of Stock':'#ef4444'}[status];
+    return `<tr data-id="${esc(p.id)}" data-cat="${esc(p.category)}" data-status="${status}"><td><i style="color:${n % 2 ? '#ec4899' : '#22c55e'}">▣</i><b>${esc(p.name)}</b></td><td>${esc(p.id)}</td><td>${esc(p.category)}</td><td>${esc(p.sku)}</td><td>${p.quantity}</td><td>Rs. ${p.price.toLocaleString('en-US')}</td><td><span style="color:${color}">● ${status}</span></td><td><details><summary aria-label="Actions">•••</summary><div><a href="product-details.html?id=${encodeURIComponent(p.id)}">View</a><a href="add-product.html?id=${encodeURIComponent(p.id)}">Edit</a><button class="del">Delete</button></div></details></td></tr>`;
+  }).join('');
+  function filter() {
+    const q = $('q').value.trim().toLowerCase(), rows = [...document.querySelectorAll('tbody tr')];
+    let shown = 0;
+    rows.forEach(r => {
+      const ok = r.textContent.toLowerCase().includes(q)
+        && (!$('cat').value || r.dataset.cat === $('cat').value)
+        && (!$('st').value || r.dataset.status === $('st').value);
+      r.hidden = !ok;
+      if (ok) shown++;
+    });
+    $('empty').hidden = shown > 0;
+    $('count').textContent = shown === rows.length ? rows.length + ' products in catalog' : shown + ' of ' + rows.length + ' products';
+  }
+  ['q', 'cat', 'st'].forEach(id => $(id).addEventListener('input', filter));
+  $('clear').onclick = () => { $('q').value = $('cat').value = $('st').value = ''; filter(); };
+  // Delete needs a second click. TODO: delete on the server too
+  document.querySelectorAll('.del').forEach(b => b.onclick = () => {
+    if (b.textContent === 'Delete') return b.textContent = 'Confirm delete';
+    const row = b.closest('tr');
+    saveProducts(loadProducts().filter(p => p.id !== row.dataset.id));
+    row.remove();
+    filter();
+  });
+  filter();
+</script>
+<script type="text/later" src="app.js"></script><script type="module" src="cloud.js"></script></body></html>
